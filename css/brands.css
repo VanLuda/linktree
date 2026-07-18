@@ -97,10 +97,14 @@ button:hover,
   filter: brightness(90%);
 }
 
-/* Homeschool Hive */
-.button-homeschool-hive {
+/* Famlo */
+.button.button-famlo {
   color: #ffffff;
-  background: #165dfb;
+  background-color: #e84855;
+}
+.button.button-famlo:hover,
+.button.button-famlo:focus {
+  filter: brightness(90%);
 }
 
 /* Amazon */
